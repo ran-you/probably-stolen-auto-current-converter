@@ -1,0 +1,14 @@
+# Whitelist: everything is ignored unless listed here.
+# decompiled/ and reference/ hold game source and other authors' mods and must never be uploaded.
+/*
+!/.gitignore
+!/README.md
+!/build.ps1
+!/publish.ps1
+!/src/
+!/workshop/
+/workshop/*
+!/workshop/description.txt
+!/tools/
+/tools/*
+!/tools/make_preview.ps1

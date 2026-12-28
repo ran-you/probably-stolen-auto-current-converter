@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Mod>
+  <ID>auto_current_converter</ID>
+  <Name>自动电流转换器 | Auto Current Converter</Name>
+  <Author>looooooper</Author>
+  <ModVersion>1.0.1</ModVersion>
+  <Description>睡觉前（点击睡袋后、营业结束界面弹出前）自动检查所有电流转换器：机器今晚需要工作就打开，否则关闭，省下夜间电费。按 F4 打开设置（可在 选项 > 按键绑定 中修改）。 / Before the End of Day panel opens, turns each Current Converter on only if its machine will work tonight, saving nightly power costs. Press F4 for settings (rebind in Options > Key Binds).</Description>
+  <GameVersions>
+    <Version>1.0.2</Version>
+  </GameVersions>
+  <Assemblies>
+    <Assembly>AutoCurrentConverter.dll</Assembly>
+  </Assemblies>
+  <Capabilities/>
+</Mod>

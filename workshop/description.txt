@@ -1,0 +1,49 @@
+[h1]自动电流转换器 | Auto Current Converter[/h1]
+
+[h2]中文[/h2]
+
+电流转换器默认一直开着，每晚都按所连机器的功耗收取电费，可机器常常早就停工了。本 mod 会在你点击睡袋之后、营业结束界面弹出之前，自动检查所有插在机器电源格里的电流转换器：机器今晚需要工作就打开，不需要就关闭。营业结束界面上的电流转换器费用按检查后的结果计算。
+
+[b]默认规则[/b]
+[list]
+[*][b]加工类[/b]（3D打印机、密码解序器、DNA编辑器、水培系统（一年生作物）、熔炉、蒸发器、净水器、水分收集器、高级涡轮增压器）：加工未完成就开；已完成（成品没取也算完成）、缺材料、缺水或加工卡住就关。材料已备好、今晚会自动开工的也算需要工作。
+[*][b]维持型[/b]（冰箱、循环水养殖系统、自动售货机、自动售水机、催陈器）：有内容就开，空着就关。注意：循环水养殖系统断电约 3 晚养殖物会死亡。
+[*][b]谈判专家（Deal Maker）[/b]：夜里从不用电，默认关闭。白天要用时请手动打开。
+[*][b]幻影投影仪、警报系统、多年生作物、超科技涡轮增压器[/b]：默认不动。
+[*]放错格子的电流转换器（只收费不供电）和损坏机器上的电流转换器：默认关闭。
+[*]无法识别的机器一律不动。被关闭的电流转换器第二天不会自动重新打开。
+[/list]
+
+[b]设置[/b]
+游戏中按 [b]F4[/b] 打开设置窗口，以上每条规则都可以修改，点“应用”立即生效；营业结束界面开着时会自动重新计算。快捷键可在 选项 > 按键绑定 中修改。设置保存在 ModConfigs/auto_current_converter.json，所有存档通用。
+
+[b]说明[/b]
+[list]
+[*]本 mod 只会修改电流转换器的开关状态（随存档保存），不修改其他存档数据，也不需要任何额外权限。
+[*]每次检查都会在 Player.log 中记录每个电流转换器的处理结果，前缀为 [AutoCurrentConverter]。
+[*]已知限制：漏斗会在夜里补料或取货，睡前的判断可能因此不准；熔炉只检查原料是否足够，不检查产出格是否已满。
+[/list]
+
+[h2]English[/h2]
+
+Current Converters stay on by default and bill every night by the connected machine's power draw, even when the machine finished long ago. After you click the Sleeping Bag and before the End of Day panel opens, this mod checks every Current Converter in a machine's power slot and turns it on only if the machine will actually work tonight. The converter cost on the End of Day panel reflects the result.
+
+[b]Default rules[/b]
+[list]
+[*][b]Production[/b] (3D Printer, Cryptographic Desequencer, DNA Manipulator, Hydroponic System with annual crops, Furnace, Evaporator, Water Purifier, Moisture Farm, Advanced Turbo Booster): on while a job is unfinished; off when done (uncollected output counts as done), missing materials or water, or stalled. Jobs that will auto-start tonight count as work.
+[*][b]Upkeep[/b] (Fridge, Recirculating Aquaculture System, Vending Machine, Vending Fountain, AgeWell): on when loaded, off when empty. Note: unpowered aquaculture livestock die in about 3 nights.
+[*][b]Deal Maker[/b]: never uses power at night, off by default. Turn it on yourself to use it during the day.
+[*][b]Mirage Projector, Alarm System, perennial crops, Hypertech Turbo Booster[/b]: left as is by default.
+[*]Misplaced Current Converters (billed but never supplying power) and converters on broken machines: off by default.
+[*]Unknown machines are never touched. Converters turned off are not turned back on in the morning.
+[/list]
+
+[b]Settings[/b]
+Press [b]F4[/b] in game to open the settings window. Every rule above can be changed and applies as soon as you press Apply; an open End of Day panel is recalculated. Rebind the key in Options > Key Binds. Settings are stored in ModConfigs/auto_current_converter.json and shared by all saves.
+
+[b]Notes[/b]
+[list]
+[*]The mod only changes Current Converter on/off states (saved with your game), nothing else in your save, and needs no capabilities.
+[*]Each check is logged to Player.log with the prefix [AutoCurrentConverter].
+[*]Known limits: hoppers may refill or empty machines during the night, which the pre-sleep check cannot foresee; the Furnace check looks at input materials only, not at a full output slot.
+[/list]
