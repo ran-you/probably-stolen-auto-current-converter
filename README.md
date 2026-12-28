@@ -45,3 +45,7 @@ powershell -ExecutionPolicy Bypass -File build.ps1 -Install
 | `tools/make_preview.ps1` | 生成封面图 / draws the preview image |
 
 本仓库不包含游戏的源码或素材。/ This repository contains no game source code or assets.
+
+## 许可证 / License
+
+[MIT](LICENSE)。只适用于本仓库的内容，不包括游戏本身。/ Covers this repository only, not the game itself.
